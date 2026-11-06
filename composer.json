@@ -31,6 +31,6 @@
     },
     "scripts": {
         "test": "phpunit tests",
-        "valgrind": "valgrind --leak-check=full --trace-children=yes --error-exitcode=1 --quiet phpunit tests"
+        "valgrind": "valgrind --leak-check=full --trace-children=yes --suppressions=php.supp --error-exitcode=1 --quiet phpunit tests"
     }
 }
